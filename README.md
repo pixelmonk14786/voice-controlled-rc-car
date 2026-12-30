@@ -137,3 +137,7 @@ Includes an ultrasonic sensor for real-time safety:
 
 ```bash
 pip install opencv-python numpy sounddevice vosk
+
+## Contributors
+- [@Uwais-ML](https://github.com/Uwais-ML)
+- [@pixelmonk14786](https://github.com/pixelmonk14786)
